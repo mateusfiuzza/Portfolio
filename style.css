@@ -2,6 +2,8 @@
     padding: 0%;
     margin: 0%;
     font-family: monospace;
+    /* font-size: min(1.4vw); */
+    scroll-behavior: smooth;
 }
 ul {
     list-style: none;
@@ -77,103 +79,98 @@ body{
 .perfil{
     width: 150px;
      border-radius: 20%;
-     Border: 0.4vh solid rgb(75, 19, 186);
-    
-     
+     Border: 0.4vh solid rgb(75, 19, 186);    
 }
 
  hr{
-border-color: rgb(101, 79, 129);
-
+    border-color: rgb(101, 79, 129);
  }
 
 .texto{
-
     display: flex;
     margin-top: 2%;
-      
-
 }
-
-.pag2{
-
+/*  */
+/* ----------------------------------------------------- Sobre mim */
+/*  */
+.pag2{  
     background: linear-gradient(90deg, rgb(0, 0, 0) 0%, rgb(0, 0, 0) 100%, rgb(0, 0, 0) 50%);
     margin: auto;
     padding-right: 5% ;
     padding-left: 5%;    
-    
-
 }
 
-.sobre, .ptittle {
-    background: linear-gradient(to right, #bc13e7, rgb(255, 255, 255), rgb(3, 3, 3));
-    background-size: 0% 100%;
-    background-repeat: no-repeat;
-    transition: background-size 1.5s ease-in-out;
-    background-clip: text;
-}
-
-.sobre:hover, .ptittle:hover{
-    background-size: 100% 100%;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent; 
-    transition:  background-size 1s ease-in-out;
-}
-
-
-
-
-
-
-
-.bio{
-    
-    margin-left: 0%;
+.baseH2{ 
     background: linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(227, 221, 221) 5%, rgb(213, 208, 208) 70%);
     padding-top: 2%;
-    font-size: 250%;
-    
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-
 }
 
+h2.sobre, h2.ptittle, h2.contato {
+    font-weight: bold;    
+    font-size: 3vw;
+    background: linear-gradient(to right, #bc13e7, rgb(255, 255, 255), rgb(3, 3, 3));
+    background-repeat: no-repeat;
+    background-size: 0% 100%;
+    background-clip: text;
+    transition: background-size 1.2s ease-in-out;
+}
+
+h2.ptittle, h2.contato {
+    margin-left: 4vw;
+}
+
+.sobre:hover, .ptittle:hover, .contato:hover{
+    background-size: 100% 100%;
+    background-clip: text;
+    transition:  background-size 1s ease-in-out;
+    -webkit-text-fill-color: transparent; 
+    -webkit-background-clip: text;
+}
 
 .eumesmo{
-    display:flex;
+    display: flex;
+    flex-direction: row;
     justify-content:space-between;
-    margin-left: 7%;
-    margin-top: 5%;
-    padding-right: 1%;
-    background: linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 5%, rgb(233, 233, 233) 70%);
-    padding-bottom: 0%;
-    font-size: 150% ;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+
+    width: 100%;
+    min-height: 150px; 
+    /* margin-left: 7%;
+    margin-top: 5%; */
+}
+
+.eumesmo #p1{
+    width: 55%;
+    flex: 1 1 300px;
+}
+
+.eumesmo #p2{
+    width: 45%;
+    text-align: right;
 }
 
 .biografia{
-
-    width: 70%;
-
-
+    font-size: 1.4vw ;
 }
 
 #unj{
     filter: contrast(150%) drop-shadow(0px 0px 0px transparent) drop-shadow(0px 0px 0px transparent);
-
-    transition: all 5s ease-in-out;
+    min-width: 296px;
+    min-height: 296px;
+    width: 20vw;
+    height: 20vw;
+    transition: filter 5s ease-in-out;
 }
-
 
 #unj:hover{
    filter: drop-shadow( -4px 5px 5px rgb(230, 9, 9))  drop-shadow( 10px 5px 10px rgb(9, 31, 230));
-   transition: all 5s ease-in-out;
+   transition: filter 5s ease-in-out;
 }   
 
-
-
+/*  */
+/* ----------------------------------------------------------- Projetos */
+/*  */
 
 .pag3{
     background: linear-gradient( rgb(0, 0, 0) 0%, rgb(0, 0, 0) 0%, rgb(22, 22, 22) 70%);
@@ -182,29 +179,23 @@ border-color: rgb(101, 79, 129);
     background-color: blue;
 }
 
-
-
-.projetos{
-    
+.projetos{    
     border: 1% solid white;
     display: flex;
     justify-content: center;
     text-align: center;
-    
 }
 
 .img{
-background: linear-gradient( rgb(255, 255, 255) 0%, rgb(0, 0, 0) 0%, rgb(62, 16, 97) 70%);
+    background: linear-gradient( rgb(255, 255, 255) 0%, rgb(0, 0, 0) 0%, rgb(62, 16, 97) 70%);
     border: #5900ff solid;
     padding-left: 0%;
     width:500% ;
-   
 }
 
 #JDM{
     border: #5900ff solid 0.1vh;
     width: 90%;
-
 }
 
 #tech{
@@ -212,7 +203,6 @@ background: linear-gradient( rgb(255, 255, 255) 0%, rgb(0, 0, 0) 0%, rgb(62, 16,
     width:95%;
     height: 98%;
 }
-
 
 /* .ptittle{
    
@@ -234,28 +224,11 @@ background: linear-gradient( rgb(255, 255, 255) 0%, rgb(0, 0, 0) 0%, rgb(62, 16,
 } */
 
 
-.contato {
-
-    font-size: 250%;
-    padding-bottom: 0%;
-}
-
-.contato:hover {
-
-    font-size: 250%;
-    padding-bottom: 0%;
-    background: linear-gradient( rgb(140, 140, 140) 0%, rgb(126, 126, 126) 20%, rgb(255, 255, 255) 70%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    transition: 0.2s; 
-}
 
 .icones{
-
     display: flex;
-    justify-content: space-between;
-    
-    
+    justify-content: space-evenly;
+    padding-bottom: 15px;
 }
 
 .im4{
@@ -263,20 +236,12 @@ background: linear-gradient( rgb(255, 255, 255) 0%, rgb(0, 0, 0) 0%, rgb(62, 16,
 }
 
 .img4{
-    
-
     transition: transform 0.5s ease-in-out; 
-    
-   
 }
 
 .img4:hover{
-
-    
     transform: scale(1.5);
     filter: brightness(0) saturate(100%) invert(14%) sepia(100%) saturate(7460%) hue-rotate(271deg) brightness(100%) contrast(2055%);
-    
-
 }
 
 img4:active{
@@ -284,11 +249,7 @@ img4:active{
     transform-origin: center; 
     
      filter: brightness(0) saturate(100%) invert(14%) sepia(100%) saturate(7460%) hue-rotate(271deg) brightness(100%) contrast(2055%);
-    
-
 }
-
-
 
 .im4 a{
     width: 100%;
@@ -302,8 +263,8 @@ img4:active{
 .im4 a:hover{
     background-color: yellow;
     background-size: 100% 100%;
-    -webkit-background-clip: text;
     background-clip: text;
+    -webkit-background-clip: text;
     -webkit-text-fill-color: transparent; 
     transition:  background-size 1s ease-in-out;
 }
@@ -313,65 +274,100 @@ img4:active{
     
     body{
         margin-right: 0%;
-
-
     }
   
-
     .img{
         width: 40%;
         transition: 0.2s; 
-
     }
-
-
 
     .eumesmo{
         display: flex;
         flex-wrap: wrap;
-
     }
 
     .biografia{
-
         width: 90%;
-    
-    
     }
 
     .unj{
-
         margin: 0%;
-        
-
     }
-
-
 
     .projetos{
         display: flex;
         flex-direction:column ;
-       
+        
+        flex-grow: 1;
         margin-left: 0%;
         justify-content: start;
         margin-right: 0%;
   }    
   
-  #JDM{
-
-    width: 248%;
-        
+    #JDM{
+        width: 100%; 
     }
 
     #tech{
-
-        width: 248%;
-        
+        width: 100%;
     }
 
 
+}
 
-  }     
+.aviso {
+margin: auto;
+width: min(873px, 100% - 2rem);
+min-height: 277px;
+box-sizing: border-box;
+padding: 28px 50px 25px;
+border: 0;
+color: #fff;
+font: 19px/26.6px Montserrat, sans-serif;
 
+/* cadeado (imagem) por cima do degradê preto → roxo */
+background:
+    url("img/cadeado.png" ) right -250px center / auto 200% no-repeat ,
+    linear-gradient(90deg, #000, #a000e0);
+    background-blend-mode: soft-light; /* ou overlay / luminosity */
+}
 
+/* Fundo desfocado atrás do aviso */
+.aviso::backdrop { backdrop-filter: blur(8px); }
 
+.aviso__titulo {
+  margin: 0 0 20.5px;
+  font: bold 4.2rem/1 Arial, Helvetica, sans-serif;
+  color: #ca5ada;
+  text-shadow: 0 0 20px rgb(200 0 230 / .3);
+}
+
+.aviso__texto { max-width: 440px; margin: 0; }
+.aviso__texto + .aviso__texto { margin-top: 30px; }
+
+/* Botão hexagonal no canto inferior direito */
+.aviso__form { position: absolute; right: 19px; bottom: 17px; }
+
+.aviso__botao {
+  width: 103px;
+  height: 49px;
+  border: 0;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  background: linear-gradient(135deg, #621771, #be25d5);
+  clip-path: polygon(17% 0, 83% 0, 100% 50%, 83% 100%, 17% 100%, 0 50%);
+  transition: transform .2s, filter .2s;
+}
+
+.aviso__botao:is(:hover, :focus-visible) { transform: scale(1.06); filter: brightness(1.12); outline: white; }
+
+/* Celular: texto menor, cadeado mais para a direita e espaço para o botão */
+@media (max-width: 700px) {
+  .aviso {
+    padding: 24px 24px 80px;
+    font-size: 16px;
+    background-position: right -90px center, 0 0;
+  }
+  .aviso__titulo { font-size: 3rem; }
+}
