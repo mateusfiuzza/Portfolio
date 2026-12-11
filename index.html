@@ -4,150 +4,158 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Graduando em Ciência da Computação. Confira meus projetos em Java, banco de dados e mais." />
+
+    <!-- Open Graph (WhatsApp, Facebook, LinkedIn, Discord...) -->
+    <meta property="og:title" content="Mateus Fiuza | Portfólio" />
+    <meta property="og:description" content="Graduando em Ciência da Computação. Confira meus projetos em Java, banco de dados e mais." />
+    <meta property="og:image" content="https://mateusfiuzza.github.io/Portfolio/img/banner.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://mateusfiuzza.github.io/Portfolio/" />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mateus Fiuza | Portfólio" />
+    <meta name="twitter:description" content="Graduando em Ciência da Computação." />
+    <meta name="twitter:image" content="https://mateusfiuzza.github.io/Portfolio/img/banner.png" />
     <title>Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
 </head>
 
 <body>
-
+    <!-- POP-UP -->
     <dialog id="aviso" class="aviso" aria-labelledby="aviso-titulo">
         <h2 id="aviso-titulo" class="aviso__titulo">Aviso!</h2>
-        <p class="aviso__texto">Este <strong>Portfólio</strong> foi criado em janeiro de 2025 e está <strong>desatualizado</strong>!</p>
+        <p class="aviso__texto">Este <strong>Portfólio</strong> foi criado em março de 2025 e está <strong>desatualizado</strong>!</p>
         <p class="aviso__texto"><strong>Fique atento</strong> às <strong>atualizações</strong> nos próximos meses!</p>
 
         <form method="dialog" class="aviso__form">
-        <button class="aviso__botao">Close</button>
+        <button id="aviso-botao" class="aviso__botao" onclick="localStorage.setItem('jaVisitou', 'true')">Close</button>
         </form>
     </dialog>
 
-    <header>
-        <ul style="display: flex; color: blueviolet;">
-            <li><a href="#">Home</a></li>
-                <li>
-                <a href="#" onclick="irPara('.pag2'); return false;">Languages </a>
-                    <ul class="dropdown">
-                        <li><a href="#" >HTML</a></li>
-                        <li><a href="#" >CSS</a></li>
-                        <li><a href="#" >JS</a></li>
-                        <li><a href="#" >Java</a></li>
-                    </ul>
+<header>
+    <nav class="navbar" aria-label="Menu principal">
+        <ul class="navbar-lista">
+            <li>
+                <a class="navbar-link" href="#">Home</a>
             </li>
-            <li><a href="#" onclick="irPara('.contato'); return false;">Contato</a></li>
+
+            <li class="navbar-dropdown">
+                <a class="navbar-link" href="#" onclick="irPara('.pag2'); return false;">Languages</a>
+
+                <ul class="navbar-submenu">
+                    <li><a class="navbar-link" href="#">HTML</a></li>
+                    <li><a class="navbar-link" href="#">CSS</a></li>
+                    <li><a class="navbar-link" href="#">JS</a></li>
+                    <li><a class="navbar-link" href="#">Java</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <a class="navbar-link" href="#" onclick="irPara('#tittle-contato'); return false;">Contato</a>
+            </li>
         </ul>
-    </header>
+    </nav>
+</header>
 
+    <main>
+        <section class="pag1">        
+            <div class="perfil">
+                
+                <div>
+                    <h1 class="name">Mateus Fiuza</h1>
+                    <p>Desenvolvedor Back-End</p>
+                </div>
     
-    <div class="pag1">
-        
-       
-   
-        <div class="h1">
-            
-            <div>
-                <h1 class="name">Mateus Fiuza</h1>
-                <p>Estudante Universitario </p>
+                <div>
+                    <img class="img-perfil" alt="Foto de Mateus Fiuza"  src="img/perfil.jpg" >
+                </div>  
             </div>
-  
-            <div>
-                 <img src="img/perfil.jpg" class="perfil">
-            </div>  
-        </div>
 
-        <div class="texto">
-            <div>
-                <p style="margin-right: 5%;">Uma pessoa muito <br> focada no que faz. </p>
-            </div>
-            <hr>
-            <div>
-                <p style=" margin-left: 5%; margin-right: 1%;"  > Muito bom em trabalhar <br> em equipe. </p>
-            </div>
-        </div>
-    </div>
-
-    <!--pag2 -->
-
-    <div class="pag2">
-        <div class="baseH2">
-            <h2 class="sobre">
-                Sobre mim:
-            </h2>
-        </div>
-
-         
-            <div class="eumesmo">
-                <div id="p1">
-                  <p style="margin-top: 8%;" class="biografia">Sou estudante da unijorge aprendendo Java Core,Arquitetura de Computadores, Arquitetura de Software e um pouco de Arquitetura de Sistemas. Sou apaixonado por desenvolver aplicações complexas. Com uma Tech Stack em diversas tecnologias como HTML, CSS, JavaScript e Java. Com o objetivo de desenvolver produtos de alta qualidade que não só atendem, mas superem as expectativas das pessoas.</p>
-                </div>    
-                <div id="p2">
-                    <img src="img/unijorge.png" id="unj">
+            <div class="descricao">
+                <div>
+                    <p>Uma pessoa muito focada no que faz. </p>
+                </div>
+                <hr>
+                <div>
+                    <p> Muito bom em trabalhar em equipe. </p>
                 </div>
             </div>
-        
-        
-        <div>
-            <div> 
-                <img src=" ">   
+        </section>
+
+        <!--pag2 -->
+
+        <section class="pag2">
+            <div class="sobremim">
+                <div id="p1">
+                    <div class="baseH2">
+                        <h2 id="tittle-biografia"> Sobre mim:</h2>
+                    </div>  
+                    <p  class="biografia">Sou estudante da unijorge aprendendo Java Core,Arquitetura de Computadores, Arquitetura de Software e um pouco de Arquitetura de Sistemas. Sou apaixonado por desenvolver aplicações complexas. Com uma Tech Stack em diversas tecnologias como HTML, CSS, JavaScript e Java. Com o objetivo de desenvolver produtos de alta qualidade que não só atendem, mas superem as expectativas das pessoas.</p>
+                </div>    
+                    
+                <div id="p2">
+                    <div alt="Logo Unijorge" id="unj" > </div>
+                </div>
+            </div> 
+        </section>   
+
+    <!--PÁGINA 3-->
+        <section class="pag3">
+            <div class="baseH2">
+                <h2 id="tittle-projetos">
+                    Projetos
+                </h2>
             </div>
 
-            <div>  
-                <img src=" "    >
-            </div>
-        </div>
+            <div class="projetos">
+                <article class="container-projeto">
+                    <img class="img-projeto" src="img/projeto.car.png" loading="lazy"
+                        alt="Imagem do site JDM sobre o mercado automotivo japonês">                    
+                </article>
 
-    </div>
-            
-<!--PÁGINA 3-->
-
-    
-    <div class="pag3">
-        <div class="baseH2">
-            <h2 class="ptittle">
-                Projetos
-            </h2>
-        </div>
-        <div class="projetos">
-            <div class="img">
-                <img src="img/projeto.car.png" id="JDM"  > 
+                <article class="container-projeto">
+                    <img class="img-projeto" src="img/tech.png" loading="lazy"
+                        alt="Imagem da página do evento TechFuture Summit">
+                </article>
             </div>
-                
-            <div class="img">
-                <img src="img/tech.png"  id="tech">               
-            </div>
-        </div>
-    </div>
-    
+        </section>
+    </main>
 
  <!--PÁGINA 4-->
 
     <footer>
         <div>
             <div class="baseH2">
-                <h2 class="contato">
+                <h2 id="tittle-contato">
                     Contato
                 </h2>
             </div>
 
             <div class="icones">
-        
-                <div class='im4'> 
+
+                <!-- <article> ou <figure> -->
+                <div class='container-icones'> 
                     <a href="https://www.linkedin.com/in/mateus-fiuza-022bb5454/" >
-                        <img class="img4" src="img/linkedin.png" width="60wh">   
+                        <img class="img-icones" alt="Linkedin" src="img/linkedin.png">   
                     </a>           
                 </div>
 
-                <div class='im4'>  
-                        <a href="https://github.com/mateusfiuzza">
-                            <img class="img4" src="img/github.png"  width="60wh"  >
-                        </a>
+                <div class='container-icones'>  
+                    <a href="https://github.com/mateusfiuzza">
+                        <img class="img-icones" alt="Github" src="img/github.png">
+                    </a>
                 </div>  
                 
-                <div class='im4'>  
-                        <a  href="mailto:mateus.fiuza@gmail.com">
-                            <img class="img4" src="img/email.png"  width="60wh"  >
-                        </a>
-                </div>
-                    
+                <div class='container-icones'>  
+                    <a  href="mailto:mateus.fiuza@gmail.com">
+                        <img class="img-icones" alt="Email" src="img/email.png">
+                    </a>
+                </div>   
             </div>
         </div>
 
