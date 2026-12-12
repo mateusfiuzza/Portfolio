@@ -395,7 +395,7 @@ div .container-icones a{
     body {
         margin-right: 0;
         align-items: center;
-        /* overflow-x: hidden; */
+        overflow-x: hidden;
     }
     .baseH2{
         text-align: center;
@@ -444,6 +444,7 @@ div .container-icones a{
         text-align: center;
     }
     .biografia, #unj{
+        justify-self: center;
         margin-inline: auto;
         background-position: left top;
         font-size: clamp(3px,6px,8px);
